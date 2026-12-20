@@ -1,0 +1,5 @@
+name,inputs,cutoff,within_budget,auc,approval_rate,realized_loss_rate,min_air,chosen
+Logistic regression (baseline),9,0.1413,True,0.7571796871862941,0.551,0.09983245970650112,0.4346320683148865,False
+"Gradient boosting, all inputs",28,0.1647,True,0.7853260348091482,0.5636666666666666,0.0999242891770134,0.642827652971157,False
+"Gradient boosting, no credit limit",26,0.1692,True,0.7842527524680818,0.5898333333333333,0.09999611801424355,0.7443865746512023,True
+"Gradient boosting, no credit limit or utilization",23,0.1447,True,0.7758461401264394,0.548,0.09885111117696858,0.7858479207931399,False

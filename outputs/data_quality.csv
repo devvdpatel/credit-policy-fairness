@@ -1,0 +1,13 @@
+rule,severity,failing_rows
+duplicate account_id,error,0
+missing value in any column,error,0
+default flag not 0 or 1,error,0
+sex code not 1 or 2,error,0
+age outside 18-100,error,0
+credit limit not positive,error,0
+repayment status outside -2..9,error,0
+"education code not documented (0, 5, 6)",warning,345
+marital code not documented (0),warning,54
+repayment status -2 or 0 (not in UCI codebook),warning,25939
+negative September bill (credit balance),warning,590
+rows identical apart from account_id,warning,35

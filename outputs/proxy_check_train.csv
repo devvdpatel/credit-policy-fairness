@@ -1,0 +1,5 @@
+protected_target,positives,auc_all_inputs,strongest_single_input,strongest_single_auc
+female,10899,0.6031711403648761,utilization_sep,0.5444221571291519
+married,8137,0.5593007513740756,credit_limit,0.5640952986603454
+under 25,1635,0.8057553460759004,credit_limit,0.8102554026036396
+age 45+,3156,0.576448486310865,utilization_sep,0.5184902282427573

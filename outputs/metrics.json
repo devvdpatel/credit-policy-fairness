@@ -1,0 +1,47 @@
+{
+  "data": {
+    "rows": 30000,
+    "defaults": 6636,
+    "train": 18000,
+    "valid": 6000,
+    "test": 6000
+  },
+  "loss_budget": 0.1,
+  "lda_tolerance": 0.01,
+  "min_group_n": 100,
+  "chosen": {
+    "label": "Gradient boosting, no credit limit",
+    "cutoff": 0.1692,
+    "test": {
+      "approval_rate": 0.5886666666666667,
+      "approved_n": 3532,
+      "realized_loss_rate": 0.10090322907192505,
+      "bad_rate": 0.10702151755379388,
+      "expected_loss_rate": 0.10132194367864714,
+      "min_air": 0.7455401559776654,
+      "auc": 0.7790494577468956
+    }
+  },
+  "rule": {
+    "approval_rate": 0.7793333333333333,
+    "approved_n": 4676,
+    "realized_loss_rate": 0.12129588431455897,
+    "bad_rate": 0.14264328485885372,
+    "model_loss_at_rule_approval": 0.12040271428480148
+  },
+  "proxy_under25_limit_auc": 0.8102554026036396,
+  "under25_actual_default_test": 0.2532347504621072,
+  "under25_mean_pd_test": 0.2731690335418595,
+  "under25_actual_95": [
+    0.21841794757725289,
+    0.29153136613153885
+  ],
+  "under25_prediction_inside_95": true,
+  "overall_default_test": 0.22116666666666668,
+  "all_inputs_test": {
+    "auc": 0.7793305382247679,
+    "approval_rate": 0.5565,
+    "realized_loss_rate": 0.10028874135413718,
+    "min_air": 0.6721188007143081
+  }
+}
